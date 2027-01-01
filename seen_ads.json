@@ -350,5 +350,13 @@
     "price": 2200,
     "published": "31.12.2026 15:42",
     "notified_at": "2026-12-31T22:41:44+02:00"
+  },
+  "945214377": {
+    "id": "945214377",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/ayfon-12-64gb-89akumulyator-ID11Y1rb.html",
+    "title": "айфон 12 64гб  89акумулятор",
+    "price": 3000,
+    "published": "01.01.2027 09:05",
+    "notified_at": "2027-01-01T09:19:07+02:00"
   }
 }

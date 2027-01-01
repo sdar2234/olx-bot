@@ -366,5 +366,53 @@
     "price": 3000,
     "published": "01.01.2027 16:31",
     "notified_at": "2027-01-01T16:46:16+02:00"
+  },
+  "942103719": {
+    "id": "942103719",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/ayfon-12-pro-maks-ID11KYdh.html",
+    "title": "Айфон 12 про макс",
+    "price": 2399,
+    "published": "26.11.2026 12:59 (обновлено 26.12.2026 12:46)",
+    "notified_at": "2027-01-01T19:00:56+02:00"
+  },
+  "936409789": {
+    "id": "936409789",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/telefon-samsung-galaxy-s25-ultra-ID11n4XH.html",
+    "title": "телефон Samsung Galaxy S25 Ultra",
+    "price": 2500,
+    "published": "30.09.2026 12:30 (обновлено 29.12.2026 11:17)",
+    "notified_at": "2027-01-01T19:00:58+02:00"
+  },
+  "939289913": {
+    "id": "939289913",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/samsung-galaxy-z-flip-3-5g-8-256gb-ID11zadj.html",
+    "title": "Samsung Galaxy Z Flip 3 5G \"8/256gb\"",
+    "price": 1999,
+    "published": "29.10.2026 15:24 (обновлено 29.12.2026 11:26)",
+    "notified_at": "2027-01-01T19:01:00+02:00"
+  },
+  "945109649": {
+    "id": "945109649",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/samsung-s21-fe-256-gb-ID11XAc1.html",
+    "title": "Samsung S21 FE 256 GB",
+    "price": 3000,
+    "published": "29.12.2026 21:11",
+    "notified_at": "2027-01-01T19:01:01+02:00"
+  },
+  "936499828": {
+    "id": "936499828",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/telefon-samsung-s20fe5g-ID11nsnV.html",
+    "title": "Телефон Samsung s20fe5g",
+    "price": 3000,
+    "published": "01.10.2026 11:23 (обновлено 30.12.2026 10:09)",
+    "notified_at": "2027-01-01T19:01:03+02:00"
+  },
+  "856161704": {
+    "id": "856161704",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/prodam-mob-telef-samsung-s-24-IDWVmLK.html",
+    "title": "Продам моб. Телеф.Samsung S 24",
+    "price": 1500,
+    "published": "12.08.2024 11:18 (обновлено 30.12.2026 10:19)",
+    "notified_at": "2027-01-01T19:01:04+02:00"
   }
 }

@@ -422,5 +422,13 @@
     "price": 2000,
     "published": "01.01.2027 19:00",
     "notified_at": "2027-01-01T19:13:03+02:00"
+  },
+  "945244554": {
+    "id": "945244554",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/iphone-12-128-black-neverlok-ID11Y9hU.html",
+    "title": "iPhone 12 128 black неверлок",
+    "price": 2900,
+    "published": "01.01.2027 20:16",
+    "notified_at": "2027-01-01T20:30:40+02:00"
   }
 }

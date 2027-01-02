@@ -430,5 +430,13 @@
     "price": 2900,
     "published": "01.01.2027 20:16",
     "notified_at": "2027-01-01T20:30:40+02:00"
+  },
+  "943400264": {
+    "id": "943400264",
+    "url": "https://www.olx.ua/d/uk/obyavlenie/iphone-13-128-gb-starlight-ID11Qpwi.html",
+    "title": "iPhone 13, 128 ГБ, Starlight",
+    "price": 900,
+    "published": "09.12.2026 17:28 (обновлено 02.01.2027 11:32)",
+    "notified_at": "2027-01-02T11:50:40+02:00"
   }
 }
